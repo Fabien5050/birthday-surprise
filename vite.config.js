@@ -2,6 +2,6 @@ import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
 
 export default defineConfig({
-  base: '/birthday-surprise/',
+  base: process.env.GITHUB_PAGES ? '/birthday-surprise/' : '/',
   plugins: [react()]
 });
